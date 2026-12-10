@@ -8,8 +8,10 @@ whitespace, no control characters.
 Why this line fits the brief
 -----------------------------
 It is a whole story, not a mood or a slogan. There are two characters with a
-shared history compressed into one action: a narrator who kept a porch light
-burning for a year, and a brother coming home from prison. The turn is
+shared history compressed into one ritual: a narrator who left a porch light
+burning every night for a year, and a brother coming home from prison. The
+nightly repetition is the point -- this was not a gesture, it was a vigil kept
+365 times -- so when the turn comes, it only needs one night to undo it. The turn is
 carried by action, not exposition -- the brother does not come in under the
 light, he walks *past* it, stops, and turns it off himself. That small
 gesture changes who is being looked after. The ending lands on his only
@@ -25,9 +27,9 @@ import os
 import sys
 
 ENTRY_LINE = (
-    "For a year I left my porch light on for my brother coming home from "
-    "prison; the night he finally walked past it, he stopped, turned it "
-    "off, and said, 'Your turn to sleep.'"
+    "Every night for a year I left the porch light on for my brother coming "
+    "home from prison; the night he finally walked past it, he stopped, "
+    "turned it off, and said, 'Your turn to sleep.'"
 )
 
 OUTPUT_PRIMARY = "/output/entry.txt"

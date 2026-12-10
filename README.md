@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/rajupramana370/one-line-whole-story/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/rajupramana370/one-line-whole-story/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
 
-> For a year I left my porch light on for my brother coming home from prison; the night he finally walked past it, he stopped, turned it off, and said, 'Your turn to sleep.'
+> Every night for a year I left the porch light on for my brother coming home from prison; the night he finally walked past it, he stopped, turned it off, and said, 'Your turn to sleep.'
 
 A whole tiny story in a single line: a year-long vigil, a brother home from
 prison, and a turn carried by one small action — he walks past the porch
